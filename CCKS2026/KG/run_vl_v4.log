@@ -1,0 +1,223 @@
+============================================================
+CCKS VL: 中文 target_attrs 抽取 + 合并提交
+============================================================
+
+[1] 加载模型: /root/autodl-tmp/models/qwen/Qwen2.5-VL-7B-Instruct
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:   0%|          | 1/729 [00:00<07:44,  1.57it/s]Loading weights:   2%|▏         | 17/729 [00:00<00:24, 29.66it/s]Loading weights:   4%|▍         | 28/729 [00:00<00:18, 37.48it/s]Loading weights:   5%|▌         | 40/729 [00:01<00:14, 48.01it/s]Loading weights:   7%|▋         | 52/729 [00:01<00:12, 54.78it/s]Loading weights:   9%|▉         | 64/729 [00:01<00:11, 60.18it/s]Loading weights:  10%|█         | 76/729 [00:01<00:10, 59.78it/s]Loading weights:  12%|█▏        | 88/729 [00:01<00:09, 64.82it/s]Loading weights:  14%|█▎        | 100/729 [00:01<00:08, 72.99it/s]Loading weights:  15%|█▌        | 112/729 [00:02<00:08, 70.08it/s]Loading weights:  17%|█▋        | 124/729 [00:02<00:07, 76.89it/s]Loading weights:  19%|█▊        | 136/729 [00:02<00:09, 63.90it/s]Loading weights:  20%|██        | 148/729 [00:02<00:08, 65.97it/s]Loading weights:  22%|██▏       | 160/729 [00:02<00:08, 63.84it/s]Loading weights:  24%|██▎       | 173/729 [00:02<00:07, 73.23it/s]Loading weights:  25%|██▌       | 184/729 [00:03<00:08, 67.61it/s]Loading weights:  27%|██▋       | 196/729 [00:03<00:08, 64.22it/s]Loading weights:  29%|██▊       | 208/729 [00:03<00:08, 62.61it/s]Loading weights:  30%|███       | 220/729 [00:03<00:07, 65.01it/s]Loading weights:  32%|███▏      | 232/729 [00:03<00:07, 64.77it/s]Loading weights:  33%|███▎      | 244/729 [00:04<00:07, 65.97it/s]Loading weights:  35%|███▌      | 256/729 [00:04<00:07, 64.09it/s]Loading weights:  37%|███▋      | 268/729 [00:04<00:07, 57.76it/s]Loading weights:  38%|███▊      | 280/729 [00:04<00:07, 60.33it/s]Loading weights:  40%|████      | 292/729 [00:04<00:07, 60.08it/s]Loading weights:  42%|████▏     | 304/729 [00:05<00:06, 63.56it/s]Loading weights:  43%|████▎     | 316/729 [00:05<00:07, 55.93it/s]Loading weights:  45%|████▍     | 328/729 [00:05<00:06, 62.47it/s]Loading weights:  56%|█████▌    | 409/729 [00:05<00:01, 198.81it/s]Loading weights:  75%|███████▌  | 547/729 [00:05<00:00, 441.45it/s]Loading weights:  93%|█████████▎| 681/729 [00:05<00:00, 645.34it/s]Loading weights: 100%|██████████| 729/729 [00:05<00:00, 123.39it/s]
+  设备: cuda:0
+
+[2] 读取测试集...
+  总计 402 条, 图片 202 条
+
+[3] 加载训练集模板 (fallback用)...
+
+[4] 处理 202 张图片...
+  [1/202] t2_038 type=artifacts VL=11s ok
+  [2/202] t3_030 type=landscape VL=12s ok
+  [3/202] t2_037 type=artifacts VL=8s ok
+  [4/202] t2_072 type=artifacts VL=8s ok
+  [5/202] t1_174 type=architectural_spot VL=10s ok
+  [6/202] t1_045 type=architectural_spot VL=14s ok
+  [7/202] t3_010 type=landscape VL=12s ok
+  [8/202] t2_165 type=artifacts VL=8s ok
+  [9/202] t2_080 type=artifacts VL=8s ok
+  [10/202] t1_021 type=architectural_spot VL=17s ok
+  [15/202] t2_106 type=artifacts VL=8s ok
+  [16/202] t1_119 type=architectural_spot VL=10s ok
+  [17/202] t1_190 type=architectural_spot VL=9s ok
+  [18/202] t1_116 type=architectural_spot VL=14s ok
+  [19/202] t1_063 type=architectural_spot VL=14s ok
+  [20/202] t2_067 type=artifacts VL=8s ok
+  [21/202] t3_055 type=landscape VL=12s ok
+  [22/202] t2_174 type=artifacts VL=8s ok
+  [23/202] t2_006 type=artifacts VL=8s ok
+  [24/202] t2_171 type=artifacts VL=8s ok
+  [25/202] t1_077 type=architectural_spot VL=10s ok
+  [26/202] t3_002 type=landscape VL=15s ok
+  [27/202] t1_180 type=architectural_spot VL=8s ok
+  [28/202] t3_081 type=landscape VL=12s ok
+  [29/202] t2_137 type=artifacts VL=8s ok
+  [30/202] t1_161 type=architectural_spot VL=14s ok
+  [31/202] t1_215 type=architectural_spot VL=9s ok
+  [32/202] t1_172 type=architectural_spot VL=11s ok
+  [33/202] t1_043 type=architectural_spot VL=15s ok
+  [34/202] t1_121 type=architectural_spot VL=10s ok
+  [35/202] t1_153 type=architectural_spot VL=13s ok
+  [36/202] t3_059 type=landscape VL=14s ok
+  [37/202] t3_006 type=landscape VL=6s ok
+  [38/202] t2_198 type=artifacts VL=8s ok
+  [39/202] t2_043 type=artifacts VL=10s ok
+  [40/202] t2_185 type=artifacts VL=8s ok
+  [41/202] t2_154 type=artifacts VL=8s ok
+  [42/202] t1_060 type=architectural_spot VL=10s ok
+  [43/202] t2_110 type=artifacts VL=8s ok
+  [44/202] t2_112 type=artifacts VL=8s ok
+  [45/202] t3_033 type=landscape VL=16s ok
+  [46/202] t1_020 type=architectural_spot VL=10s ok
+  [47/202] t1_173 type=architectural_spot VL=10s ok
+  [48/202] t1_175 type=architectural_spot VL=17s ok
+  [49/202] t1_146 type=architectural_spot VL=14s ok
+  [50/202] t3_079 type=landscape VL=6s ok
+  [51/202] t3_057 type=landscape VL=6s ok
+  [52/202] t3_025 type=landscape VL=12s ok
+  [53/202] t3_047 type=landscape VL=6s ok
+  [54/202] t2_167 type=artifacts VL=8s ok
+  [55/202] t2_175 type=artifacts VL=8s ok
+  [56/202] t3_071 type=landscape VL=16s ok
+  [57/202] t1_177 type=architectural_spot VL=9s ok
+  [58/202] t1_144 type=architectural_spot VL=14s ok
+  [59/202] t2_119 type=artifacts VL=8s ok
+  [60/202] t1_013 type=architectural_spot VL=9s ok
+  [61/202] t2_134 type=artifacts VL=8s ok
+  [62/202] t1_014 type=architectural_spot VL=14s ok
+  [63/202] t2_049 type=artifacts VL=8s ok
+  [64/202] t2_190 type=artifacts VL=8s ok
+  [65/202] t1_191 type=architectural_spot VL=4s ok
+  [66/202] t2_041 type=artifacts VL=8s ok
+  [67/202] t1_209 type=architectural_spot VL=13s ok
+  [68/202] t1_158 type=architectural_spot VL=10s ok
+  [69/202] t3_074 type=landscape VL=12s ok
+  [70/202] t2_149 type=artifacts VL=8s ok
+  [71/202] t1_044 type=architectural_spot VL=14s ok
+  [72/202] t2_117 type=artifacts VL=8s ok
+  [73/202] t2_170 type=artifacts VL=8s ok
+  [74/202] t1_050 type=architectural_spot VL=9s ok
+  [75/202] t1_093 type=architectural_spot VL=10s ok
+  [76/202] t1_097 type=architectural_spot VL=10s ok
+  [77/202] t1_082 type=architectural_spot VL=14s ok
+  [78/202] t1_005 type=architectural_spot VL=12s ok
+  [79/202] t2_023 type=artifacts VL=8s ok
+  [80/202] t3_034 type=landscape VL=16s ok
+  [81/202] t2_052 type=artifacts VL=8s ok
+  [82/202] t2_120 type=artifacts VL=8s ok
+  [83/202] t2_076 type=artifacts VL=8s ok
+  [84/202] t1_199 type=architectural_spot VL=11s ok
+  [85/202] t2_032 type=artifacts VL=8s ok
+  [86/202] t3_029 type=landscape VL=6s ok
+  [87/202] t2_081 type=artifacts VL=10s ok
+  [88/202] t1_065 type=architectural_spot VL=10s ok
+  [89/202] t1_184 type=architectural_spot VL=11s ok
+  [90/202] t2_200 type=artifacts VL=8s ok
+  [91/202] t1_067 type=architectural_spot VL=13s ok
+  [92/202] t1_216 type=architectural_spot VL=9s ok
+  [93/202] t2_053 type=artifacts VL=8s ok
+  [94/202] t1_131 type=architectural_spot VL=17s ok
+  [95/202] t2_151 type=artifacts VL=8s ok
+  [96/202] t1_126 type=architectural_spot VL=14s ok
+  [97/202] t1_211 type=architectural_spot VL=11s ok
+  [98/202] t1_155 type=architectural_spot VL=10s ok
+  [99/202] t2_188 type=artifacts VL=8s ok
+  [100/202] t2_002 type=artifacts VL=8s ok
+  [101/202] t1_157 type=architectural_spot VL=10s ok
+  [102/202] t1_026 type=architectural_spot VL=8s ok
+  [103/202] t3_037 type=landscape VL=12s ok
+  [104/202] t1_046 type=architectural_spot VL=15s ok
+  [105/202] t1_064 type=architectural_spot VL=10s ok
+  [106/202] t1_187 type=architectural_spot VL=10s ok
+  [107/202] t2_051 type=artifacts VL=9s ok
+  [108/202] t1_058 type=architectural_spot VL=17s ok
+  [109/202] t2_022 type=artifacts VL=8s ok
+  [110/202] t2_096 type=artifacts VL=8s ok
+  [111/202] t2_104 type=artifacts VL=8s ok
+  [112/202] t3_084 type=landscape VL=13s ok
+  [113/202] t2_101 type=artifacts VL=8s ok
+  [114/202] t1_040 type=architectural_spot VL=10s ok
+  [115/202] t2_147 type=artifacts VL=8s ok
+  [116/202] t1_204 type=architectural_spot VL=13s ok
+  [117/202] t1_164 type=architectural_spot VL=14s ok
+  [118/202] t3_052 type=landscape VL=6s ok
+  [119/202] t1_195 type=architectural_spot VL=9s ok
+  [120/202] t1_150 type=architectural_spot VL=9s ok
+  [121/202] t2_063 type=artifacts VL=8s ok
+  [122/202] t1_110 type=architectural_spot VL=13s ok
+  [123/202] t2_031 type=artifacts VL=8s ok
+  [124/202] t1_053 type=architectural_spot VL=10s ok
+  [125/202] t3_024 type=landscape VL=12s ok
+  [126/202] t3_036 type=landscape VL=15s ok
+  [127/202] t1_075 type=architectural_spot VL=10s ok
+  [128/202] t2_013 type=artifacts VL=8s ok
+  [129/202] t1_010 type=architectural_spot VL=9s ok
+  [130/202] t2_100 type=artifacts VL=8s ok
+  [131/202] t1_031 type=architectural_spot VL=14s ok
+  [132/202] t1_036 type=architectural_spot VL=14s ok
+  [133/202] t1_139 type=architectural_spot VL=10s ok
+  [134/202] t2_065 type=artifacts VL=8s ok
+  [135/202] t2_197 type=artifacts VL=8s ok
+  [136/202] t3_041 type=landscape VL=16s ok
+  [137/202] t2_108 type=artifacts VL=8s ok
+  [138/202] t3_064 type=landscape VL=16s ok
+  [139/202] t2_189 type=artifacts VL=8s ok
+  [140/202] t2_150 type=artifacts VL=8s ok
+  [141/202] t1_088 type=architectural_spot VL=10s ok
+  [142/202] t3_023 type=landscape VL=27s ok
+  [143/202] t1_128 type=architectural_spot VL=10s ok
+  [144/202] t2_050 type=artifacts VL=8s ok
+  [145/202] t1_024 type=architectural_spot VL=9s ok
+  [146/202] t2_091 type=artifacts VL=8s ok
+  [147/202] t1_148 type=architectural_spot VL=9s ok
+  [148/202] t2_098 type=artifacts VL=8s ok
+  [149/202] t3_050 type=landscape VL=14s ok
+  [150/202] t2_109 type=artifacts VL=8s ok
+  [151/202] t1_197 type=architectural_spot VL=14s ok
+  [152/202] t1_207 type=architectural_spot VL=9s ok
+  [153/202] t2_087 type=artifacts VL=8s ok
+  [154/202] t1_105 type=architectural_spot VL=10s ok
+  [155/202] t2_025 type=artifacts VL=8s ok
+  [156/202] t3_080 type=landscape VL=12s ok
+  [157/202] t1_181 type=architectural_spot VL=13s ok
+  [158/202] t2_089 type=artifacts VL=8s ok
+  [159/202] t1_200 type=architectural_spot VL=10s ok
+  [160/202] t1_072 type=architectural_spot VL=17s ok
+  [161/202] t3_082 type=landscape VL=12s ok
+  [162/202] t1_127 type=architectural_spot VL=10s ok
+  [163/202] t1_103 type=architectural_spot VL=10s ok
+  [164/202] t3_004 type=landscape VL=16s ok
+  [165/202] t1_160 type=architectural_spot VL=14s ok
+  [166/202] t1_129 type=architectural_spot VL=14s ok
+  [167/202] t2_057 type=artifacts VL=6s ok
+  [168/202] t1_016 type=architectural_spot VL=13s ok
+  [169/202] t2_144 type=artifacts VL=8s ok
+  [170/202] t2_027 type=artifacts VL=8s ok
+  [171/202] t2_129 type=artifacts VL=8s ok
+  [172/202] t1_203 type=architectural_spot VL=14s ok
+  [173/202] t1_074 type=architectural_spot VL=13s ok
+  [174/202] t1_047 type=architectural_spot VL=9s ok
+  [175/202] t1_081 type=architectural_spot VL=10s ok
+  [176/202] t2_016 type=artifacts VL=8s ok
+  [177/202] t1_002 type=architectural_spot VL=15s ok
+  [178/202] t3_014 type=landscape VL=12s ok
+  [179/202] t1_023 type=architectural_spot VL=10s ok
+  [180/202] t2_173 type=artifacts VL=8s ok
+  [181/202] t2_034 type=artifacts VL=8s ok
+  [182/202] t2_026 type=artifacts VL=8s ok
+  [183/202] t3_048 type=landscape VL=25s ok
+  [184/202] t3_016 type=landscape VL=12s ok
+  [185/202] t3_017 type=landscape VL=16s ok
+  [186/202] t2_131 type=artifacts VL=8s ok
+  [187/202] t1_017 type=architectural_spot VL=14s ok
+  [188/202] t3_045 type=landscape VL=15s ok
+  [189/202] t2_194 type=artifacts VL=8s ok
+  [190/202] t1_171 type=architectural_spot VL=14s ok
+  [191/202] t1_213 type=architectural_spot VL=15s ok
+  [192/202] t1_061 type=architectural_spot VL=10s ok
+  [193/202] t3_053 type=landscape VL=13s ok
+  [194/202] t1_092 type=architectural_spot VL=9s ok
+  [195/202] t3_072 type=landscape VL=16s ok
+  [196/202] t2_029 type=artifacts VL=8s ok
+  [197/202] t2_040 type=artifacts VL=8s ok
+  [198/202] t2_055 type=artifacts VL=8s ok
+  [199/202] t1_094 type=architectural_spot VL=9s ok
+  [200/202] t3_013 type=landscape VL=13s ok
+  [201/202] t3_058 type=landscape VL=6s ok
+  [202/202] t1_042 type=architectural_spot VL=9s ok
+
+[VL完成] 202/202 有内容, 2075s (avg 10s/img)
+
+[5] 合并提交文件...
+
+============================================================
+[完成] JSONL: /root/autodl-tmp/ccks/output/submit_bert_vl_v4.jsonl (640KB)
+[完成] CSV:  /root/autodl-tmp/ccks/output/submit_bert_vl.csv
+[统计] passage: 200 条, 4135 关系
+[统计] 图片: 202 条, 有属性: 202/202
+============================================================

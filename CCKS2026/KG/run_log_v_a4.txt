@@ -1,0 +1,8 @@
+[start] v_a4: relations prompt + few-shot 优化
+time: 2026-07-04 12:51:51
+=== A v_a4: relations prompt + few-shot 优化 (5-fold x 5 sample) ===
+train=200, p_data=100
+entity_dict size: 2366
+real few-shot loaded: ['p_168', 'p_471', 'p_77', 'p_58', 'p_79']
+
+--- variant A_baseline ---

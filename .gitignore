@@ -1,0 +1,43 @@
+# Model weights (too large for git)
+*.bin
+*.pth
+*.safetensors
+*.pt
+*.onnx
+*.gguf
+
+# Model offload / shard files
+offload/
+*.dat
+*.idx
+*.pack
+*.rev
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Large binary/media files
+*.psd
+*.psb
+*.mp4
+*.zip
+*.rar
+*.7z
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Temp files
+temp_*
+tmp/

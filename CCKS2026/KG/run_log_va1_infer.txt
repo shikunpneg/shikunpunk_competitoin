@@ -1,0 +1,82 @@
+﻿python : C:\Users\1653
+2\AppData\Local\Progra
+ms\Python\Python311\Li
+b\site-packages\reques
+ts\__init__.py:113: Re
+questsDependencyWarnin
+g: urllib3 (2.6.3) or 
+chardet (7.4.3)/charse
+t_normalizer (3.4.4) d
+oesn't match a support
+ed version!
+所在位置 行:1 字符: 47
++ ... \KG; $env:PYTHON
+UNBUFFERED="1"; python
+ run_v_a1_infer.py 2>&
+1 | Out-F ...
++                     
+                ~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (C:\Users\1   
+ 6532\...ported ve    
+rsion!:String) []    ,
+ RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+  warnings.warn(
+[23:08:19] === A姒?v_a1_infer: 鍏ㄩ噺璁粌+鎺ㄧ悊 ===
+[23:08:19]   璁粌: 200, 娴嬭瘯: 400
+[23:08:19] 
+[1] jieba 璇嶅吀
+Building prefix dict f
+rom the default dictio
+nary ...
+Loading model from cac
+he C:\Users\16532\AppD
+ata\Local\Temp\jieba.c
+ache
+Loading model cost 1.6
+92 seconds.
+Prefix dict has been b
+uilt successfully.
+[23:08:21]   璇嶅吀澶у皬: 2366
+[23:08:21] 
+[2] BERT 鍏ㄩ噺璁粌
+[23:08:21]   璁粌鏍锋湰: 100
+[23:08:55]   Epoch 1/3 | 20.8s
+[23:09:16]   Epoch 2/3 | 21.4s
+[23:09:38]   Epoch 3/3 | 21.5s
+[23:09:39]   淇濆瓨妯″瀷: v_a1_bert_crf.pt
+[23:09:39] 
+[3] 浠诲姟涓€鎺ㄧ悊 (BERT + jieba + LLM relations)
+[23:09:40]   [1/200] p_376: 27 ents, 0 rels
+[23:09:40]   [2/200] p_229: 18 ents, 0 rels
+[23:09:40]   [3/200] p_383: 18 ents, 0 rels
+[23:09:41]   [4/200] p_119: 19 ents, 0 rels
+[23:09:41]   [5/200] p_91: 48 ents, 0 rels
+[23:09:46]   [20/200] p_392: 20 ents, 0 rels
+[23:09:53]   [40/200] p_310: 39 ents, 0 rels
+[23:09:59]   [60/200] p_21: 30 ents, 0 rels
+[23:10:04]   [80/200] p_297: 34 ents, 0 rels
+[23:10:09]   [100/200] p_249: 35 ents, 0 rels
+[23:10:14]   [120/200] p_28: 26 ents, 0 rels
+[23:10:19]   [140/200] p_386: 40 ents, 0 rels
+[23:10:24]   [160/200] p_415: 17 ents, 0 rels
+[23:10:29]   [180/200] p_182: 62 ents, 0 rels
+[23:10:33]   [200/200] p_31: 24 ents, 0 rels
+[23:10:33]   浠诲姟涓€瀹屾垚: 200 鏉?
+[23:10:33] 
+[4] 浠诲姟浜?(璁粌闆嗕紬鏁?
+[23:10:33]   type 榛樿鍊? ['landscape', 'artifacts', 'architectural_spot']
+[23:10:34]   浠诲姟浜屽畬鎴? 200 鏉?
+[23:10:34] 
+[5] 鍚堝苟+鍐欐枃浠?
+[23:10:34]   浠诲姟涓€: 200鏉? 鎬诲疄浣?161 (avg 35.8), 鍏崇郴0 (avg 0.0)
+[23:10:34]   浠诲姟浜? 200鏉? 鎬籿f 1583 (avg 7.9)
+[23:10:34]   杈撳嚭: E:\ccks\KG/dataset/submit_v_a1.csv
+[23:10:34]   杈撳嚭: E:\ccks\KG/dataset/submit_v_a1.jsonl
